@@ -65,6 +65,7 @@ In English: Alpow is an iPhone app with snow forecasts for French ski resorts in
 - [Enneigement à Chabanon : hauteur de neige et prévisions](https://alpow.bonout.com/stations/chabanon/) ([en](https://alpow.bonout.com/en/resorts/chabanon/)) : Alpes-de-Haute-Provence, Ubaye.
 - [Enneigement à Chaillol, Chalhòl : hauteur de neige et prévisions](https://alpow.bonout.com/stations/chaillol-chalhol/) ([en](https://alpow.bonout.com/en/resorts/chaillol-chalhol/)) : Hautes-Alpes, Champsaur.
 - [Enneigement à Chamrousse : hauteur de neige et prévisions](https://alpow.bonout.com/stations/chamrousse/) ([en](https://alpow.bonout.com/en/resorts/chamrousse/)) : Isère, Belledonne.
+- [Enneigement à Châtel : hauteur de neige et prévisions](https://alpow.bonout.com/stations/chatel/) ([en](https://alpow.bonout.com/en/resorts/chatel/)) : Haute-Savoie, Chablais.
 - [Enneigement à Col de l'Arzelier : hauteur de neige et prévisions](https://alpow.bonout.com/stations/col-de-l-arzelier/) ([en](https://alpow.bonout.com/en/resorts/col-de-l-arzelier/)) : Isère, Vercors.
 - [Enneigement à Col de Marcieu : hauteur de neige et prévisions](https://alpow.bonout.com/stations/col-de-marcieu/) ([en](https://alpow.bonout.com/en/resorts/col-de-marcieu/)) : Isère, Chartreuse.
 - [Enneigement à Col de Plainpalais : hauteur de neige et prévisions](https://alpow.bonout.com/stations/col-de-plainpalais/) ([en](https://alpow.bonout.com/en/resorts/col-de-plainpalais/)) : Savoie, Bauges.
@@ -79,7 +80,6 @@ In English: Alpow is an iPhone app with snow forecasts for French ski resorts in
 - [Enneigement à Espace Cambre d'Aze : hauteur de neige et prévisions](https://alpow.bonout.com/stations/espace-cambre-d-aze/) ([en](https://alpow.bonout.com/en/resorts/espace-cambre-d-aze/)) : Pyrénées-Orientales, Cerdagne Canigou.
 - [Enneigement à Espace Diamant : hauteur de neige et prévisions](https://alpow.bonout.com/stations/espace-diamant/) ([en](https://alpow.bonout.com/en/resorts/espace-diamant/)) : Savoie, Beaufortain.
 - [Enneigement à Espace Haute Maurienne Vanoise : hauteur de neige et prévisions](https://alpow.bonout.com/stations/espace-haute-maurienne-vanoise/) ([en](https://alpow.bonout.com/en/resorts/espace-haute-maurienne-vanoise/)) : Savoie, Haute-Maurienne.
-- [Enneigement à Espace Liberté : hauteur de neige et prévisions](https://alpow.bonout.com/stations/espace-liberte/) ([en](https://alpow.bonout.com/en/resorts/espace-liberte/)) : Haute-Savoie, Chablais.
 - [Enneigement à Espace Lumière : hauteur de neige et prévisions](https://alpow.bonout.com/stations/espace-lumiere/) ([en](https://alpow.bonout.com/en/resorts/espace-lumiere/)) : Alpes-de-Haute-Provence, Ubaye.
 - [Enneigement à Evasion Mont Blanc : hauteur de neige et prévisions](https://alpow.bonout.com/stations/evasion-mont-blanc/) ([en](https://alpow.bonout.com/en/resorts/evasion-mont-blanc/)) : Haute-Savoie, Mont-Blanc.
 - [Enneigement à Font d'Urle Chaud Clapier : hauteur de neige et prévisions](https://alpow.bonout.com/stations/font-d-urle-chaud-clapier/) ([en](https://alpow.bonout.com/en/resorts/font-d-urle-chaud-clapier/)) : Drôme, Vercors.
