@@ -72,6 +72,7 @@ In English: Alpow is an iPhone app with snow forecasts for French ski resorts in
 - [Enneigement à Col de Porte : hauteur de neige et prévisions](https://alpow.bonout.com/stations/col-de-porte/) ([en](https://alpow.bonout.com/en/resorts/col-de-porte/)) : Isère, Chartreuse.
 - [Enneigement à Col de Turini/​Camp d'Argent : hauteur de neige et prévisions](https://alpow.bonout.com/stations/col-de-turini-camp-d-argent/) ([en](https://alpow.bonout.com/en/resorts/col-de-turini-camp-d-argent/)) : Alpes-Maritimes, Mercantour.
 - [Enneigement à Colline des Bains : hauteur de neige et prévisions](https://alpow.bonout.com/stations/colline-des-bains/) ([en](https://alpow.bonout.com/en/resorts/colline-des-bains/)) : Isère, Vercors.
+- [Enneigement à Crest-Voland Cohennoz : hauteur de neige et prévisions](https://alpow.bonout.com/stations/crest-voland-cohennoz/) ([en](https://alpow.bonout.com/en/resorts/crest-voland-cohennoz/)) : Savoie, Beaufortain.
 - [Enneigement à Crévoux : hauteur de neige et prévisions](https://alpow.bonout.com/stations/crevoux/) ([en](https://alpow.bonout.com/en/resorts/crevoux/)) : Hautes-Alpes, Embrunnais Parpaillon.
 - [Enneigement à Domaine Alpin du Col d'Ornon : hauteur de neige et prévisions](https://alpow.bonout.com/stations/domaine-alpin-du-col-d-ornon/) ([en](https://alpow.bonout.com/en/resorts/domaine-alpin-du-col-d-ornon/)) : Isère, Oisans.
 - [Enneigement à Domaine Autrans - Méaudre : hauteur de neige et prévisions](https://alpow.bonout.com/stations/domaine-autrans-meaudre/) ([en](https://alpow.bonout.com/en/resorts/domaine-autrans-meaudre/)) : Isère, Vercors.
@@ -82,6 +83,7 @@ In English: Alpow is an iPhone app with snow forecasts for French ski resorts in
 - [Enneigement à Espace Haute Maurienne Vanoise : hauteur de neige et prévisions](https://alpow.bonout.com/stations/espace-haute-maurienne-vanoise/) ([en](https://alpow.bonout.com/en/resorts/espace-haute-maurienne-vanoise/)) : Savoie, Haute-Maurienne.
 - [Enneigement à Espace Lumière : hauteur de neige et prévisions](https://alpow.bonout.com/stations/espace-lumiere/) ([en](https://alpow.bonout.com/en/resorts/espace-lumiere/)) : Alpes-de-Haute-Provence, Ubaye.
 - [Enneigement à Evasion Mont Blanc : hauteur de neige et prévisions](https://alpow.bonout.com/stations/evasion-mont-blanc/) ([en](https://alpow.bonout.com/en/resorts/evasion-mont-blanc/)) : Haute-Savoie, Mont-Blanc.
+- [Enneigement à Flumet : hauteur de neige et prévisions](https://alpow.bonout.com/stations/flumet/) ([en](https://alpow.bonout.com/en/resorts/flumet/)) : Savoie, Mont-Blanc.
 - [Enneigement à Font d'Urle Chaud Clapier : hauteur de neige et prévisions](https://alpow.bonout.com/stations/font-d-urle-chaud-clapier/) ([en](https://alpow.bonout.com/en/resorts/font-d-urle-chaud-clapier/)) : Drôme, Vercors.
 - [Enneigement à Forêt Blanche : Vars/Risoul : hauteur de neige et prévisions](https://alpow.bonout.com/stations/foret-blanche-vars-risoul/) ([en](https://alpow.bonout.com/en/resorts/foret-blanche-vars-risoul/)) : Hautes-Alpes, Embrunnais Parpaillon.
 - [Enneigement à Formiguères : hauteur de neige et prévisions](https://alpow.bonout.com/stations/formigueres/) ([en](https://alpow.bonout.com/en/resorts/formigueres/)) : Pyrénées-Orientales, Capcir Puymorens.
@@ -137,6 +139,7 @@ In English: Alpow is an iPhone app with snow forecasts for French ski resorts in
 - [Enneigement aux Planards (Chamonix) : hauteur de neige et prévisions](https://alpow.bonout.com/stations/les-planards-chamonix/) ([en](https://alpow.bonout.com/en/resorts/les-planards-chamonix/)) : Haute-Savoie, Mont-Blanc.
 - [Enneigement aux Portes du Mont-Blanc : hauteur de neige et prévisions](https://alpow.bonout.com/stations/les-portes-du-mont-blanc/) ([en](https://alpow.bonout.com/en/resorts/les-portes-du-mont-blanc/)) : Haute-Savoie, Aravis.
 - [Enneigement aux Portes du Soleil : hauteur de neige et prévisions](https://alpow.bonout.com/stations/les-portes-du-soleil/) ([en](https://alpow.bonout.com/en/resorts/les-portes-du-soleil/)) : Haute-Savoie, Chablais.
+- [Enneigement aux Saisies : hauteur de neige et prévisions](https://alpow.bonout.com/stations/les-saisies/) ([en](https://alpow.bonout.com/en/resorts/les-saisies/)) : Savoie, Beaufortain.
 - [Enneigement aux Signaraux : hauteur de neige et prévisions](https://alpow.bonout.com/stations/les-signaraux/) ([en](https://alpow.bonout.com/en/resorts/les-signaraux/)) : Isère, Oisans.
 - [Enneigement aux Sybelles : hauteur de neige et prévisions](https://alpow.bonout.com/stations/les-sybelles/) ([en](https://alpow.bonout.com/en/resorts/les-sybelles/)) : Savoie, Maurienne.
 - [Enneigement aux Trois Vallées : hauteur de neige et prévisions](https://alpow.bonout.com/stations/les-trois-vallees/) ([en](https://alpow.bonout.com/en/resorts/les-trois-vallees/)) : Savoie, Vanoise.
@@ -150,6 +153,7 @@ In English: Alpow is an iPhone app with snow forecasts for French ski resorts in
 - [Enneigement à Montclar : hauteur de neige et prévisions](https://alpow.bonout.com/stations/montclar/) ([en](https://alpow.bonout.com/en/resorts/montclar/)) : Alpes-de-Haute-Provence, Ubaye.
 - [Enneigement à Montgenèvre : hauteur de neige et prévisions](https://alpow.bonout.com/stations/montgenevre/) ([en](https://alpow.bonout.com/en/resorts/montgenevre/)) : Hautes-Alpes, Thabor.
 - [Enneigement à Montmin - Col de la Forclaz : hauteur de neige et prévisions](https://alpow.bonout.com/stations/montmin-col-de-la-forclaz/) ([en](https://alpow.bonout.com/en/resorts/montmin-col-de-la-forclaz/)) : Haute-Savoie, Aravis.
+- [Enneigement à Notre-Dame-de-Bellecombe : hauteur de neige et prévisions](https://alpow.bonout.com/stations/notre-dame-de-bellecombe/) ([en](https://alpow.bonout.com/en/resorts/notre-dame-de-bellecombe/)) : Savoie, Beaufortain.
 - [Enneigement à Orcières Merlette : hauteur de neige et prévisions](https://alpow.bonout.com/stations/orcieres-merlette/) ([en](https://alpow.bonout.com/en/resorts/orcieres-merlette/)) : Hautes-Alpes, Champsaur.
 - [Enneigement à Orelle : hauteur de neige et prévisions](https://alpow.bonout.com/stations/orelle/) ([en](https://alpow.bonout.com/en/resorts/orelle/)) : Savoie, Vanoise.
 - [Enneigement à Paradiski : hauteur de neige et prévisions](https://alpow.bonout.com/stations/paradiski/) ([en](https://alpow.bonout.com/en/resorts/paradiski/)) : Savoie, Vanoise.
@@ -160,6 +164,7 @@ In English: Alpow is an iPhone app with snow forecasts for French ski resorts in
 - [Enneigement à Pra-Loup 1600 : hauteur de neige et prévisions](https://alpow.bonout.com/stations/pra-loup-1600/) ([en](https://alpow.bonout.com/en/resorts/pra-loup-1600/)) : Alpes-de-Haute-Provence, Ubaye.
 - [Enneigement à Pralognan-la-Vanoise : hauteur de neige et prévisions](https://alpow.bonout.com/stations/pralognan-la-vanoise/) ([en](https://alpow.bonout.com/en/resorts/pralognan-la-vanoise/)) : Savoie, Vanoise.
 - [Enneigement à Praz de Lys Sommand : hauteur de neige et prévisions](https://alpow.bonout.com/stations/praz-de-lys-sommand/) ([en](https://alpow.bonout.com/en/resorts/praz-de-lys-sommand/)) : Haute-Savoie, Chablais.
+- [Enneigement à Praz-sur-Arly : hauteur de neige et prévisions](https://alpow.bonout.com/stations/praz-sur-arly/) ([en](https://alpow.bonout.com/en/resorts/praz-sur-arly/)) : Savoie, Mont-Blanc.
 - [Enneigement à Puy-Saint-Vincent : hauteur de neige et prévisions](https://alpow.bonout.com/stations/puy-saint-vincent/) ([en](https://alpow.bonout.com/en/resorts/puy-saint-vincent/)) : Hautes-Alpes, Pelvoux.
 - [Enneigement à Queyras - Aiguilles : hauteur de neige et prévisions](https://alpow.bonout.com/stations/queyras-aiguilles/) ([en](https://alpow.bonout.com/en/resorts/queyras-aiguilles/)) : Hautes-Alpes, Queyras.
 - [Enneigement à Queyras - Arvieux : hauteur de neige et prévisions](https://alpow.bonout.com/stations/queyras-arvieux/) ([en](https://alpow.bonout.com/en/resorts/queyras-arvieux/)) : Hautes-Alpes, Queyras.
